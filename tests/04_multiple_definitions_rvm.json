@@ -1,0 +1,2327 @@
+{
+  "builtin_info_table": [],
+  "entry_points": {
+    "data.test04_multiple_definitions.result": 0
+  },
+  "instruction_data": {
+    "array_create_params": [],
+    "builtin_call_params": [],
+    "chained_index_params": [
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 5,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 11
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 5,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 14
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 16
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 20
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 20
+          }
+        ],
+        "root": 1
+      },
+      {
+        "dest": 2,
+        "path_components": [
+          {
+            "Literal": 4
+          },
+          {
+            "Literal": 5
+          }
+        ],
+        "root": 1
+      }
+    ],
+    "comprehension_begin_params": [],
+    "function_call_params": [],
+    "loop_params": [
+      {
+        "body_start": 94,
+        "collection": 2,
+        "key_reg": 3,
+        "loop_end": 100,
+        "mode": "ForEach",
+        "result_reg": 5,
+        "value_reg": 4
+      }
+    ],
+    "object_create_params": [
+      {
+        "dest": 1,
+        "fields": [],
+        "literal_key_fields": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "template_literal_idx": 3
+      },
+      {
+        "dest": 7,
+        "fields": [],
+        "literal_key_fields": [
+          [
+            5,
+            8
+          ],
+          [
+            12,
+            6
+          ]
+        ],
+        "template_literal_idx": 13
+      },
+      {
+        "dest": 7,
+        "fields": [],
+        "literal_key_fields": [
+          [
+            5,
+            8
+          ],
+          [
+            12,
+            6
+          ]
+        ],
+        "template_literal_idx": 13
+      },
+      {
+        "dest": 5,
+        "fields": [],
+        "literal_key_fields": [
+          [
+            5,
+            6
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "template_literal_idx": 13
+      },
+      {
+        "dest": 7,
+        "fields": [],
+        "literal_key_fields": [
+          [
+            5,
+            6
+          ],
+          [
+            12,
+            9
+          ]
+        ],
+        "template_literal_idx": 13
+      }
+    ],
+    "set_create_params": [
+      {
+        "dest": 8,
+        "elements": [
+          7
+        ]
+      },
+      {
+        "dest": 9,
+        "elements": [
+          8
+        ]
+      }
+    ],
+    "virtual_data_document_lookup_params": []
+  },
+  "instruction_spans": [
+    {
+      "column": 0,
+      "length": 0,
+      "line": 0,
+      "source_index": 0
+    },
+    {
+      "column": 0,
+      "length": 0,
+      "line": 0,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 22,
+      "line": 88,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 5,
+      "line": 89,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 13,
+      "line": 90,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 11,
+      "line": 91,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 22,
+      "line": 88,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 22,
+      "line": 88,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 22,
+      "line": 88,
+      "source_index": 0
+    },
+    {
+      "column": 18,
+      "length": 65,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 13,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 15,
+      "line": 12,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 15,
+      "line": 12,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 5,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 5,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 18,
+      "length": 65,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 64,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 12,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 15,
+      "line": 17,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 15,
+      "line": 17,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 4,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 4,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 64,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 18,
+      "length": 57,
+      "line": 20,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 21,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 21,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 5,
+      "line": 21,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 25,
+      "line": 21,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 25,
+      "line": 21,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 15,
+      "line": 22,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 15,
+      "line": 22,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 5,
+      "line": 20,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 5,
+      "line": 20,
+      "source_index": 0
+    },
+    {
+      "column": 18,
+      "length": 57,
+      "line": 20,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 68,
+      "line": 25,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 26,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 26,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 12,
+      "line": 26,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 26,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 26,
+      "source_index": 0
+    },
+    {
+      "column": 9,
+      "length": 15,
+      "line": 27,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 19,
+      "line": 27,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 19,
+      "line": 27,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 11,
+      "line": 25,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 11,
+      "line": 25,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 68,
+      "line": 25,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 91,
+      "line": 34,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 35,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 35,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 13,
+      "line": 35,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 35,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 35,
+      "source_index": 0
+    },
+    {
+      "column": 32,
+      "length": 24,
+      "line": 36,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 41,
+      "line": 36,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 13,
+      "line": 32,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 61,
+      "line": 31,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 61,
+      "line": 31,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 91,
+      "line": 34,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 86,
+      "line": 42,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 43,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 43,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 12,
+      "line": 43,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 43,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 43,
+      "source_index": 0
+    },
+    {
+      "column": 30,
+      "length": 22,
+      "line": 44,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 37,
+      "line": 44,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 12,
+      "line": 40,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 57,
+      "line": 39,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 57,
+      "line": 39,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 86,
+      "line": 42,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 37,
+      "line": 50,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 51,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 51,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 5,
+      "line": 51,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 25,
+      "line": 51,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 25,
+      "line": 51,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 5,
+      "line": 48,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 8,
+      "line": 49,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 12,
+      "line": 49,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 23,
+      "line": 47,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 23,
+      "line": 47,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 37,
+      "line": 50,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 40,
+      "line": 57,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 17,
+      "line": 58,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 17,
+      "line": 58,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 17,
+      "line": 58,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 29,
+      "line": 58,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 6,
+      "line": 56,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 10,
+      "line": 56,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 21,
+      "line": 54,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 21,
+      "line": 54,
+      "source_index": 0
+    },
+    {
+      "column": 24,
+      "length": 17,
+      "line": 58,
+      "source_index": 0
+    },
+    {
+      "column": 3,
+      "length": 40,
+      "line": 57,
+      "source_index": 0
+    },
+    {
+      "column": 33,
+      "length": 45,
+      "line": 62,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 63,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 63,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 13,
+      "line": 63,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 63,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 63,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 4,
+      "line": 62,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 6,
+      "line": 62,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 4,
+      "line": 62,
+      "source_index": 0
+    },
+    {
+      "column": 33,
+      "length": 45,
+      "line": 62,
+      "source_index": 0
+    },
+    {
+      "column": 32,
+      "length": 38,
+      "line": 66,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 19,
+      "line": 67,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 19,
+      "line": 67,
+      "source_index": 0
+    },
+    {
+      "column": 28,
+      "length": 4,
+      "line": 67,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 27,
+      "line": 67,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 27,
+      "line": 67,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 4,
+      "line": 66,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 7,
+      "line": 66,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 4,
+      "line": 66,
+      "source_index": 0
+    },
+    {
+      "column": 32,
+      "length": 38,
+      "line": 66,
+      "source_index": 0
+    },
+    {
+      "column": 36,
+      "length": 44,
+      "line": 70,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 71,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 71,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 12,
+      "line": 71,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 71,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 32,
+      "line": 71,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 7,
+      "line": 70,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 6,
+      "line": 70,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 7,
+      "line": 70,
+      "source_index": 0
+    },
+    {
+      "column": 36,
+      "length": 44,
+      "line": 70,
+      "source_index": 0
+    },
+    {
+      "column": 34,
+      "length": 37,
+      "line": 74,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 75,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 75,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 5,
+      "line": 75,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 25,
+      "line": 75,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 25,
+      "line": 75,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 5,
+      "line": 74,
+      "source_index": 0
+    },
+    {
+      "column": 14,
+      "length": 6,
+      "line": 74,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 5,
+      "line": 74,
+      "source_index": 0
+    },
+    {
+      "column": 34,
+      "length": 37,
+      "line": 74,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 38,
+      "line": 94,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 19,
+      "line": 95,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 19,
+      "line": 95,
+      "source_index": 0
+    },
+    {
+      "column": 28,
+      "length": 4,
+      "line": 95,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 27,
+      "line": 95,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 27,
+      "line": 95,
+      "source_index": 0
+    },
+    {
+      "column": 1,
+      "length": 54,
+      "line": 94,
+      "source_index": 0
+    },
+    {
+      "column": 1,
+      "length": 54,
+      "line": 94,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 38,
+      "line": 94,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 45,
+      "line": 98,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 99,
+      "source_index": 0
+    },
+    {
+      "column": 15,
+      "length": 15,
+      "line": 99,
+      "source_index": 0
+    },
+    {
+      "column": 25,
+      "length": 13,
+      "line": 99,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 99,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 33,
+      "line": 99,
+      "source_index": 0
+    },
+    {
+      "column": 1,
+      "length": 61,
+      "line": 98,
+      "source_index": 0
+    },
+    {
+      "column": 1,
+      "length": 61,
+      "line": 98,
+      "source_index": 0
+    },
+    {
+      "column": 17,
+      "length": 45,
+      "line": 98,
+      "source_index": 0
+    }
+  ],
+  "instructions": [
+    {
+      "CallRule": {
+        "dest": 1,
+        "rule_index": 0
+      }
+    },
+    {
+      "Return": {
+        "value": 1
+      }
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 0
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 2,
+        "rule_index": 1
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 3,
+        "rule_index": 2
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 4,
+        "rule_index": 3
+      }
+    },
+    {
+      "ObjectCreate": {
+        "params_index": 0
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 1
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 1
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 0
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 6
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 5,
+        "rule_index": 4
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 5
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 7
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 6
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 1
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 1
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 8
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 5,
+        "rule_index": 4
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 5
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 4
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 6
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 1
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 2
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 9
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 5,
+        "rule_index": 4
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 5
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 9
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 6
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 1
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 3
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 8
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 5,
+        "rule_index": 4
+      }
+    },
+    {
+      "Not": {
+        "dest": 6,
+        "operand": 5
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 6
+      }
+    },
+    {
+      "Load": {
+        "dest": 7,
+        "literal_idx": 10
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 7
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 2
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 4
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 6
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 5
+      }
+    },
+    {
+      "Move": {
+        "dest": 6,
+        "src": 5
+      }
+    },
+    {
+      "Load": {
+        "dest": 8,
+        "literal_idx": 6
+      }
+    },
+    {
+      "ObjectCreate": {
+        "params_index": 1
+      }
+    },
+    {
+      "SetAdd": {
+        "set": 0,
+        "value": 7
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 2
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 6
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 8
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 7
+      }
+    },
+    {
+      "Move": {
+        "dest": 6,
+        "src": 5
+      }
+    },
+    {
+      "Load": {
+        "dest": 8,
+        "literal_idx": 8
+      }
+    },
+    {
+      "ObjectCreate": {
+        "params_index": 2
+      }
+    },
+    {
+      "SetAdd": {
+        "set": 0,
+        "value": 7
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 2
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 8
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 9
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 9
+      }
+    },
+    {
+      "Load": {
+        "dest": 7,
+        "literal_idx": 15
+      }
+    },
+    {
+      "SetCreate": {
+        "params_index": 0
+      }
+    },
+    {
+      "ObjectCreate": {
+        "params_index": 3
+      }
+    },
+    {
+      "SetAdd": {
+        "set": 0,
+        "value": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 2
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 9
+      }
+    },
+    {
+      "LoopStart": {
+        "params_index": 0
+      }
+    },
+    {
+      "Move": {
+        "dest": 6,
+        "src": 4
+      }
+    },
+    {
+      "Load": {
+        "dest": 8,
+        "literal_idx": 17
+      }
+    },
+    {
+      "SetCreate": {
+        "params_index": 1
+      }
+    },
+    {
+      "ObjectCreate": {
+        "params_index": 4
+      }
+    },
+    {
+      "SetAdd": {
+        "set": 0,
+        "value": 7
+      }
+    },
+    {
+      "LoopNext": {
+        "body_start": 94,
+        "loop_end": 100
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 3
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 10
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 6
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "Load": {
+        "dest": 5,
+        "literal_idx": 18
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 19
+      }
+    },
+    {
+      "ObjectSet": {
+        "key": 6,
+        "obj": 0,
+        "value": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 3
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 11
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 21
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "Load": {
+        "dest": 5,
+        "literal_idx": 21
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 22
+      }
+    },
+    {
+      "ObjectSet": {
+        "key": 6,
+        "obj": 0,
+        "value": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 3
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 12
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 8
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "Load": {
+        "dest": 5,
+        "literal_idx": 23
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 19
+      }
+    },
+    {
+      "ObjectSet": {
+        "key": 6,
+        "obj": 0,
+        "value": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 3
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 13
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 9
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "Load": {
+        "dest": 5,
+        "literal_idx": 9
+      }
+    },
+    {
+      "Load": {
+        "dest": 6,
+        "literal_idx": 19
+      }
+    },
+    {
+      "ObjectSet": {
+        "key": 6,
+        "obj": 0,
+        "value": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 4
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 14
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 21
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "LoadBool": {
+        "dest": 5,
+        "value": true
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 4
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "ChainedIndex": {
+        "params_index": 15
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 6
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "LoadBool": {
+        "dest": 5,
+        "value": true
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    }
+  ],
+  "literals": [
+    "decision",
+    "roles",
+    "labels",
+    {
+      "decision": "<undefined>",
+      "labels": "<undefined>",
+      "roles": "<undefined>"
+    },
+    "user",
+    "role",
+    "administrator",
+    "admin",
+    "regular_user",
+    "guest",
+    "quarantined",
+    "global_scopes",
+    "scopes",
+    {
+      "role": "<undefined>",
+      "scopes": "<undefined>"
+    },
+    "team_scopes",
+    "readonly",
+    "groups",
+    "member",
+    "full",
+    "access",
+    "verified",
+    true,
+    "audited",
+    "limited"
+  ],
+  "metadata": {
+    "compiled_at": "unknown",
+    "compiler_version": "0.5.0",
+    "needs_recompilation": false,
+    "needs_runtime_recursion_check": false,
+    "optimization_level": 0,
+    "rego_v0": false,
+    "source_info": "unknown"
+  },
+  "program_structure": {
+    "dispatch_window_size": 2,
+    "main_entry_point": 0,
+    "max_rule_window_size": 10
+  },
+  "rule_infos": [
+    {
+      "default_literal_index": null,
+      "definitions": [
+        [
+          2
+        ]
+      ],
+      "destructuring_blocks": [
+        null
+      ],
+      "function_info": null,
+      "name": "data.test04_multiple_definitions.result",
+      "num_registers": 5,
+      "result_reg": 0,
+      "rule_type": "Complete"
+    },
+    {
+      "default_literal_index": null,
+      "definitions": [
+        [
+          9
+        ],
+        [
+          20
+        ],
+        [
+          31
+        ],
+        [
+          42
+        ]
+      ],
+      "destructuring_blocks": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "function_info": null,
+      "name": "data.test04_multiple_definitions.allow",
+      "num_registers": 8,
+      "result_reg": 0,
+      "rule_type": "Complete"
+    },
+    {
+      "default_literal_index": null,
+      "definitions": [
+        [
+          54
+        ],
+        [
+          66
+        ],
+        [
+          78
+        ],
+        [
+          90
+        ]
+      ],
+      "destructuring_blocks": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "function_info": null,
+      "name": "data.test04_multiple_definitions.allowed_roles",
+      "num_registers": 10,
+      "result_reg": 0,
+      "rule_type": "PartialSet"
+    },
+    {
+      "default_literal_index": null,
+      "definitions": [
+        [
+          101
+        ],
+        [
+          111
+        ],
+        [
+          121
+        ],
+        [
+          131
+        ]
+      ],
+      "destructuring_blocks": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "function_info": null,
+      "name": "data.test04_multiple_definitions.user_labels",
+      "num_registers": 7,
+      "result_reg": 0,
+      "rule_type": "PartialObject"
+    },
+    {
+      "default_literal_index": null,
+      "definitions": [
+        [
+          141
+        ],
+        [
+          150
+        ]
+      ],
+      "destructuring_blocks": [
+        null,
+        null
+      ],
+      "function_info": null,
+      "name": "data.test04_multiple_definitions.user_is_trusted",
+      "num_registers": 6,
+      "result_reg": 0,
+      "rule_type": "Complete"
+    }
+  ],
+  "rule_tree": {
+    "data": {
+      "test04_multiple_definitions": {
+        "allow": 1,
+        "allowed_roles": 2,
+        "result": 0,
+        "user_is_trusted": 4,
+        "user_labels": 3
+      }
+    }
+  },
+  "sources": [
+    {
+      "content": "# Test 4: Multiple rule definitions (else clause)\n# Uses multiple rule bodies (else semantics)\n# RVM constructs: Multiple rule definitions, JUMP_IF_FALSE\n\npackage test04_multiple_definitions\n\nimport rego.v1\n\n# Rule with multiple definitions (else semantics)\nallow := \"admin\" if {\n    input.user.role == \"administrator\"\n    user_is_trusted\n}\n\nallow := \"user\" if {\n    input.user.role == \"regular_user\"\n    user_is_trusted\n}\n\nallow := \"guest\" if {\n    input.user.role == \"guest\"\n    user_is_trusted\n}\n\nallow := \"quarantined\" if {\n    input.user.role == \"regular_user\"\n    not user_is_trusted\n}\n\n# Partial set rule now yields rich role objects\nallowed_roles contains {\n    \"role\": \"administrator\",\n    \"scopes\": global_scopes #{scope | scope := global_scopes[_]}\n} if {\n    input.user.role == \"administrator\"\n    global_scopes := input.user.global_scopes\n}\n\nallowed_roles contains {\n    \"role\": \"regular_user\",\n    \"scopes\": team_scopes #{scope | scope := team_scopes[_]}\n} if {\n    input.user.role == \"regular_user\"\n    team_scopes := input.user.team_scopes\n}\n\nallowed_roles contains {\n    \"role\": \"guest\",\n    \"scopes\": {\"readonly\"}\n} if {\n    input.user.role == \"guest\"\n}\n\nallowed_roles contains {\n    \"role\": group,\n    \"scopes\": {\"member\"}\n} if {\n    group := input.user.groups[_]\n}\n\n# Object rule with multiple definitions (no loops)\nuser_labels[\"access\"] := \"full\" if {\n    input.user.role == \"administrator\"\n}\n\nuser_labels[\"audited\"] := true if {\n    input.user.verified == true\n}\n\nuser_labels[\"access\"] := \"limited\" if {\n    input.user.role == \"regular_user\"\n}\n\nuser_labels[\"access\"] := \"guest\" if {\n    input.user.role == \"guest\"\n}\n\n# user_labels[\"flags\"] := {flag | flag := feature_flags[_]} if {\n#     feature_flags := input.user.feature_flags\n#     count(feature_flags) > 0\n# }\n\n# user_labels[\"projects\"] := [proj.name | proj := projects[_]] if {\n#     projects := input.user.projects\n#     count(projects) > 0\n# }\n\nresult := {\n    \"decision\": allow,\n    \"roles\": allowed_roles,\n    \"labels\": user_labels\n}\n\nuser_is_trusted if {\n    input.user.verified == true\n}\n\nuser_is_trusted if {\n    input.user.role == \"administrator\"\n}",
+      "name": "tests/policies/04_multiple_definitions.rego"
+    }
+  ]
+}

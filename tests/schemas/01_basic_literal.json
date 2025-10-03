@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Basic Literal Test Schema",
+  "description": "Schema for test 01 - no input needed, just literal values",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}

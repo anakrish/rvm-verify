@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Sets Test Schema",
+  "description": "Schema for test 07 - set operations and partial sets",
+  "type": "object",
+  "properties": {
+    "user": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "User ID"
+        },
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["read", "write", "delete", "admin"]
+          },
+          "description": "User permissions as array"
+        }
+      },
+      "required": ["id", "permissions"],
+      "additionalProperties": false
+    },
+    "resources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "public": {
+            "type": "boolean",
+            "description": "Whether resource is public"
+          },
+          "owner": {
+            "type": "string",
+            "description": "Resource owner ID"
+          }
+        },
+        "required": ["public"],
+        "additionalProperties": false
+      },
+      "description": "Map of resource ID to resource info"
+    },
+    "resource": {
+      "type": "string",
+      "description": "Resource being accessed"
+    }
+  },
+  "required": ["user", "resources", "resource"],
+  "additionalProperties": false
+}

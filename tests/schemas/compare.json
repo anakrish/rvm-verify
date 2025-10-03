@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "field1": {
+      "type": "object",
+      "properties": {
+        "details": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "minLength": 8
+            }
+          },
+          "required": ["status"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["details"],
+      "additionalProperties": false
+    },
+    "field2": {
+      "type": "object",
+      "properties": {
+        "details": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "minLength": 8
+            }
+          },
+          "required": ["status"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["details"],
+      "additionalProperties": false
+    },
+    "s_string": {
+      "type": "string",
+      "enum": ["alpha", "omega"]
+    },
+    "s_number": {
+      "type": "number",
+      "enum": [42]
+    }
+  },
+  "required": ["field1", "field2"],
+  "additionalProperties": false
+}

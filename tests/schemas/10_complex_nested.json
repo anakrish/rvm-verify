@@ -1,0 +1,121 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Complex Nested Test Schema", 
+  "description": "Schema for test 10 - complex nested policy with loops",
+  "type": "object",
+  "properties": {
+    "user": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["active", "inactive", "suspended"],
+          "description": "User account status"
+        },
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 20,
+          "description": "User permissions"
+        },
+        "allowed_hours": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "start": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 23,
+                "description": "Start hour (24h format)"
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 23,
+                "description": "End hour (24h format)"
+              }
+            },
+            "required": ["start", "end"],
+            "additionalProperties": false
+          },
+          "description": "Allowed time windows"
+        }
+      },
+      "required": ["status", "permissions", "allowed_hours"],
+      "additionalProperties": false
+    },
+    "session": {
+      "type": "object",
+      "properties": {
+        "expires_at": {
+          "type": "integer",
+          "description": "Session expiration timestamp (nanoseconds)"
+        }
+      },
+      "required": ["expires_at"],
+      "additionalProperties": false
+    },
+    "requested_category": {
+      "type": "string",
+      "enum": ["documents", "admin", "reports", "settings"],
+      "description": "Category of resource being accessed"
+    },
+    "resources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["documents", "admin", "reports", "settings"]
+          },
+          "required_permissions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Permissions required to access this resource"
+          }
+        },
+        "required": ["category", "required_permissions"],
+        "additionalProperties": false
+      },
+      "description": "Map of resource ID to resource metadata"
+    },
+    "users": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "permissions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "owned_resources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Resource IDs owned by this user"
+          }
+        },
+        "required": ["permissions"],
+        "additionalProperties": false
+      },
+      "description": "Map of user ID to user data"
+    },
+    "max_permissions_per_user": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "description": "Maximum allowed permissions per user"
+    }
+  },
+  "required": ["user", "session", "requested_category", "resources", "users", "max_permissions_per_user"],
+  "additionalProperties": false
+}

@@ -81,3 +81,39 @@ Fuel/height
   * Remove all positional unrolling over `MAX_OBJECT_FIELDS`; drop `object_size`, `object_key`, and `object_value` function declarations and their uses.
   * Adjust schema constraints and extractors to iterate over the new recursive structure instead of index-based accessors. Ensure result reconstruction respects the new constructors.
   * Regenerate `tmp/*.smt2` fixtures to verify the SMT no longer includes enumerated `object_key obj i` clauses and that Z3 returns quickly on the basic tests.
+
+## Guard/Entrypoint Update Plan (2025-09-30)
+
+- **Typed guard handling**
+  - Stop asserting each branch guard (and their disjunction) inside `_execute_rule_typed`; only use guards for span tracking and result multiplexing.
+  - Retain per-branch guard expressions so spans keep the full condition, and compute an `any_branch_taken` expression to record in `_rule_branch_activity` for parity with the legacy path.
+
+- **Entrypoint requirement flow**
+  - Let `_apply_entrypoint_requirement` handle both pipelines: feed it the typed entrypoint expression and the recorded branch-activity flags instead of unconditional success assertions.
+  - Change the default requirement to unconstrained (`any`), and make `--require-success` / `--require-failure` opt-in toggles.
+  - Ensure `_ensure_global_constraints` calls `_apply_entrypoint_requirement` exactly once regardless of mode.
+
+- **Fallback semantics**
+  - Keep the existing "false on miss" fallback for boolean rules, but rely on the new branch-activity expression for all other rule kinds instead of asserting guard success globally.
+  - Initialize/reset `_rule_branch_activity` for both pipelines so entrypoint success/failure constraints remain well-defined.
+
+
+## Schema-Guided Model Hinting (2025-10-01)
+
+- **Custom JSON Schema extensions**
+  - Allow vendor-prefixed keywords (for example, `"x-z3"`) that carry solver hints without breaking Draft-07 compatibility.
+  - Support fields such as `template`, `start`, and `padding` for counter-based string generation, plus `preferredValues` to seed soft constraints.
+  - Pair hints with standard annotations (`examples`, `default`) so tooling without hint support still has reasonable documentation.
+
+- **Converter integration**
+  - When `_build_schema_constraints_typed` encounters hint metadata, emit hard constraints (regex, length) and introduce integer witnesses for templated strings (`name = Concat(prefix, IntToStr(idx))`).
+  - Register soft objectives (`assert-soft`) when `preferredValues` are present, ensuring the solver gravitates toward meaningful literals while preserving satisfiability.
+  - Maintain per-path counters (e.g., `portCounter`) so repeated elements receive distinct names consistent with the template.
+
+- **Fallback heuristics**
+  - Retain minimal defaults (like `Length >= 1`) even without hints to avoid empty-string artifacts.
+  - During extraction, if the model leaves a symbol unconstrained, consult the same hint block to synthesize a human-friendly value (using `fallback` or templates).
+
+- **Operational guidance**
+  - Document the hint vocabulary and encourage schema authors to localize domain-specific naming rules there rather than baking them into converter logic.
+  - Keep a small, shared library of hint handlers so additional schemas can opt in incrementally without touching core solver code.

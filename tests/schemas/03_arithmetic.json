@@ -1,0 +1,119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Arithmetic Test Schema",
+  "description": "Schema for test 03 - nested arithmetic and relational checks",
+  "type": "object",
+  "properties": {
+    "user": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object",
+          "properties": {
+            "age": {
+              "type": "integer",
+              "minimum": 18,
+              "maximum": 70
+            },
+            "experience_years": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 40
+            }
+          },
+          "required": ["age", "experience_years"],
+          "additionalProperties": false
+        },
+        "scores": {
+          "type": "object",
+          "properties": {
+            "math": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 100
+            },
+            "science": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 100
+            }
+          },
+          "required": ["math", "science"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["profile", "scores"],
+      "additionalProperties": false
+    },
+    "accounts": {
+      "type": "object",
+      "properties": {
+        "primary": {
+          "type": "object",
+          "properties": {
+            "balance": {
+              "type": "number",
+              "minimum": 1000,
+              "maximum": 100000
+            },
+            "pending_fees": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 5000
+            }
+          },
+          "required": ["balance", "pending_fees"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["primary"],
+      "additionalProperties": false
+    },
+    "metrics": {
+      "type": "object",
+      "properties": {
+  "projects_completed": { "type": "integer", "minimum": 1, "maximum": 500 },
+  "projects_reviewed": { "type": "integer", "minimum": 1, "maximum": 500 },
+  "years_tracked": { "type": "integer", "minimum": 1, "maximum": 50 }
+      },
+      "required": ["projects_completed", "projects_reviewed", "years_tracked"],
+      "additionalProperties": false
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["active", "inactive"]
+        }
+      },
+      "required": ["status"],
+      "additionalProperties": false
+    },
+    "system": {
+      "type": "object",
+      "properties": {
+        "checks": {
+          "type": "object",
+          "properties": {
+            "region": {
+              "type": "string",
+              "enum": ["us-east", "us-west", "eu-central"]
+            },
+            "last_login_hours": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 168
+            }
+          },
+          "required": ["region", "last_login_hours"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["checks"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["user", "accounts", "metrics", "flags", "system"],
+  "additionalProperties": false
+}

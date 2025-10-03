@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Input Access Test Schema", 
+  "description": "Schema for test 02 - simple field access",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "enum": ["admin", "user", "guest"],
+      "description": "User name for access control"
+    }
+  },
+  "required": ["name"],
+  "additionalProperties": false
+}

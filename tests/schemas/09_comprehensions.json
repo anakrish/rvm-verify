@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Comprehensions Test Schema",
+  "description": "Schema for test 09 - array, set, and object comprehensions",
+  "type": "object",
+  "properties": {
+    "users": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "User ID"
+          },
+          "name": {
+            "type": "string",
+            "description": "User name"
+          },
+          "role": {
+            "type": "string",
+            "enum": ["admin", "user", "guest"],
+            "description": "User role"
+          },
+          "department": {
+            "type": "string", 
+            "enum": ["engineering", "sales", "marketing", "hr"],
+            "description": "User department"
+          }
+        },
+        "required": ["id", "name", "role", "department"],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 10,
+      "description": "Array of users"
+    },
+    "requester_id": {
+      "type": "string",
+      "description": "ID of user making the request"
+    }
+  },
+  "required": ["users", "requester_id"],
+  "additionalProperties": false
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Allowed Server Policy Input",
+  "type": "object",
+  "description": "Input schema for the allowed_server.rego policy. The policy evaluates whether any public-facing server exposes insecure protocols.",
+  "additionalProperties": false,
+  "required": [
+    "servers",
+    "ports",
+    "networks"
+  ],
+  "properties": {
+    "servers": {
+      "type": "array",
+      "description": "Collection of servers to evaluate for protocol and exposure compliance.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "protocols",
+          "ports"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier for the server.",
+            "x-z3": {
+              "preferredValues": [
+                "app",
+                "db",
+                "cache",
+                "ci",
+                "busybox"
+              ],
+              "fallback": "server-{index}"
+            }
+          },
+          "protocols": {
+            "type": "array",
+            "description": "Protocols exposed by the server (e.g. http, https, telnet).",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "x-z3": {
+                "preferredValues": [
+                  "https",
+                  "ssh",
+                  "mysql",
+                  "memcache",
+                  "http",
+                  "telnet"
+                ],
+                "fallback": "proto-{index}"
+              }
+            }
+          },
+          "ports": {
+            "type": "array",
+            "description": "Identifiers of ports associated with the server.",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "x-z3": {
+                "preferredValues": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ],
+                "fallback": "port-{index}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ports": {
+      "type": "array",
+      "description": "Port inventory including network association for each port.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "network"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the port.",
+            "x-z3": {
+              "preferredValues": [
+                "p1",
+                "p2",
+                "p3"
+              ],
+              "fallback": "port-{index}"
+            }
+          },
+          "network": {
+            "type": "string",
+            "description": "Identifier of the network where the port resides.",
+            "x-z3": {
+              "preferredValues": [
+                "net1",
+                "net2",
+                "net3",
+                "net4"
+              ],
+              "fallback": "net-{index}"
+            }
+          }
+        }
+      }
+    },
+    "networks": {
+      "type": "array",
+      "description": "Networks available to ports referenced by servers.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "public"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the network.",
+            "x-z3": {
+              "preferredValues": [
+                "net1",
+                "net2",
+                "net3",
+                "net4"
+              ],
+              "fallback": "net-{index}"
+            }
+          },
+          "public": {
+            "type": "boolean",
+            "description": "Indicates whether the network is publicly accessible."
+          }
+        }
+      }
+    }
+  }
+}

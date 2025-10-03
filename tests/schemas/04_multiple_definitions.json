@@ -1,0 +1,140 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Multiple Definitions Test Schema",
+  "description": "Schema for test 04 - multiple rule definitions (else semantics)",
+  "type": "object",
+  "properties": {
+    "user": {
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "enum": ["administrator", "regular_user", "guest"],
+          "description": "User role for access control"
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "Whether user account is verified"
+        },
+        "groups": {
+          "type": "array",
+          "description": "Named groups the user belongs to",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "x-z3": {
+              "template": "group-{index}",
+              "start": 1
+            }
+          },
+          "minItems": 2,
+          "uniqueItems": true
+        },
+        "global_scopes": {
+          "type": "array",
+          "description": "Administrative scopes available to the user",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "x-z3": {
+              "preferredValues": [
+                "User.Read.All",
+                "Directory.Read.All",
+                "Group.Read.All",
+                "Application.Read.All",
+                "Mail.Read",
+                "Calendars.Read"
+              ],
+              "fallback": "CustomScope.{index}"
+            }
+          },
+          "minItems": 3,
+          "uniqueItems": true
+        },
+        "team_scopes": {
+          "type": "array",
+          "description": "Team-level scopes available to the user",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "x-z3": {
+              "preferredValues": [
+                "vso.work",
+                "vso.code",
+                "vso.build",
+                "vso.test",
+                "vso.release",
+                "vso.project"
+              ],
+              "fallback": "vso.custom_{index}"
+            }
+          },
+          "minItems": 4,
+          "uniqueItems": true
+        },
+        "feature_flags": {
+          "type": "array",
+          "description": "Feature flags toggled for the user",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "x-z3": {
+              "template": "flag-{index}",
+              "start": 1
+            }
+          },
+          "minItems": 2,
+          "uniqueItems": true
+        },
+        "projects": {
+          "type": "array",
+          "description": "Projects associated with the user",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[A-Za-z0-9_.-]+$",
+                "description": "Human-readable project identifier",
+                "x-z3": {
+                  "template": "project-{index}",
+                  "counter": "projectCounter",
+                  "start": 1
+                }
+              },
+              "tags": {
+                "type": "array",
+                "description": "Unique tags applied to the project",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "x-z3": {
+                    "preferredValues": [
+                      "Environment:Production",
+                      "Environment:Staging",
+                      "Environment:Development",
+                      "CostCenter:Engineering",
+                      "Owner:Platform",
+                      "Compliance:Required"
+                    ],
+                    "fallback": "CustomTag:{index}"
+                  }
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": ["name"],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        }
+      },
+      "required": ["role"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["user"],
+  "additionalProperties": false
+}

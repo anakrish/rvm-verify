@@ -1,0 +1,446 @@
+{
+  "builtin_info_table": [
+    {
+      "name": "count",
+      "num_args": 1
+    }
+  ],
+  "entry_points": {
+    "data.example.has_telnet_server": 0
+  },
+  "instruction_data": {
+    "array_create_params": [],
+    "builtin_call_params": [
+      {
+        "args": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "builtin_index": 0,
+        "dest": 2,
+        "num_args": 1
+      }
+    ],
+    "chained_index_params": [],
+    "comprehension_begin_params": [],
+    "function_call_params": [],
+    "loop_params": [
+      {
+        "body_start": 15,
+        "collection": 2,
+        "key_reg": 3,
+        "loop_end": 26,
+        "mode": "ForEach",
+        "result_reg": 5,
+        "value_reg": 4
+      },
+      {
+        "body_start": 18,
+        "collection": 7,
+        "key_reg": 8,
+        "loop_end": 25,
+        "mode": "ForEach",
+        "result_reg": 10,
+        "value_reg": 9
+      }
+    ],
+    "object_create_params": [],
+    "set_create_params": [],
+    "virtual_data_document_lookup_params": []
+  },
+  "instruction_spans": [
+    {
+      "column": 0,
+      "length": 0,
+      "line": 0,
+      "source_index": 0
+    },
+    {
+      "column": 0,
+      "length": 0,
+      "line": 0,
+      "source_index": 0
+    },
+    {
+      "column": 19,
+      "length": 37,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 14,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 10,
+      "length": 21,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 30,
+      "length": 1,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 26,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 26,
+      "line": 11,
+      "source_index": 0
+    },
+    {
+      "column": 1,
+      "length": 55,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 1,
+      "length": 55,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 19,
+      "length": 37,
+      "line": 10,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 268,
+      "line": 14,
+      "source_index": 0
+    },
+    {
+      "column": 20,
+      "length": 13,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 20,
+      "length": 13,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 20,
+      "length": 13,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 26,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 16,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 16,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 29,
+      "length": 6,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 30,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 5,
+      "length": 30,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 22,
+      "length": 9,
+      "line": 14,
+      "source_index": 0
+    },
+    {
+      "column": 22,
+      "length": 9,
+      "line": 14,
+      "source_index": 0
+    },
+    {
+      "column": 22,
+      "length": 9,
+      "line": 14,
+      "source_index": 0
+    },
+    {
+      "column": 11,
+      "length": 16,
+      "line": 16,
+      "source_index": 0
+    },
+    {
+      "column": 20,
+      "length": 13,
+      "line": 15,
+      "source_index": 0
+    },
+    {
+      "column": 27,
+      "length": 268,
+      "line": 14,
+      "source_index": 0
+    }
+  ],
+  "instructions": [
+    {
+      "CallRule": {
+        "dest": 1,
+        "rule_index": 0
+      }
+    },
+    {
+      "Return": {
+        "value": 1
+      }
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 0
+      }
+    },
+    {
+      "CallRule": {
+        "dest": 1,
+        "rule_index": 1
+      }
+    },
+    {
+      "BuiltinCall": {
+        "params_index": 0
+      }
+    },
+    {
+      "Load": {
+        "dest": 3,
+        "literal_idx": 0
+      }
+    },
+    {
+      "Eq": {
+        "dest": 4,
+        "left": 2,
+        "right": 3
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 4
+      }
+    },
+    {
+      "LoadBool": {
+        "dest": 5,
+        "value": true
+      }
+    },
+    {
+      "Move": {
+        "dest": 0,
+        "src": 5
+      }
+    },
+    {
+      "RuleReturn": {}
+    },
+    {
+      "RuleInit": {
+        "result_reg": 0,
+        "rule_index": 1
+      }
+    },
+    {
+      "LoadInput": {
+        "dest": 1
+      }
+    },
+    {
+      "IndexLiteral": {
+        "container": 1,
+        "dest": 2,
+        "literal_idx": 1
+      }
+    },
+    {
+      "LoopStart": {
+        "params_index": 0
+      }
+    },
+    {
+      "Move": {
+        "dest": 6,
+        "src": 4
+      }
+    },
+    {
+      "IndexLiteral": {
+        "container": 6,
+        "dest": 7,
+        "literal_idx": 2
+      }
+    },
+    {
+      "LoopStart": {
+        "params_index": 1
+      }
+    },
+    {
+      "Load": {
+        "dest": 11,
+        "literal_idx": 3
+      }
+    },
+    {
+      "Eq": {
+        "dest": 12,
+        "left": 9,
+        "right": 11
+      }
+    },
+    {
+      "AssertCondition": {
+        "condition": 12
+      }
+    },
+    {
+      "LoadBool": {
+        "dest": 13,
+        "value": true
+      }
+    },
+    {
+      "IndexLiteral": {
+        "container": 6,
+        "dest": 14,
+        "literal_idx": 4
+      }
+    },
+    {
+      "SetAdd": {
+        "set": 0,
+        "value": 13
+      }
+    },
+    {
+      "LoopNext": {
+        "body_start": 18,
+        "loop_end": 25
+      }
+    },
+    {
+      "LoopNext": {
+        "body_start": 15,
+        "loop_end": 26
+      }
+    },
+    {
+      "RuleReturn": {}
+    }
+  ],
+  "literals": [
+    4,
+    "servers",
+    "protocols",
+    "telnet",
+    "id"
+  ],
+  "metadata": {
+    "compiled_at": "unknown",
+    "compiler_version": "0.5.0",
+    "needs_recompilation": false,
+    "needs_runtime_recursion_check": false,
+    "optimization_level": 0,
+    "rego_v0": false,
+    "source_info": "unknown"
+  },
+  "program_structure": {
+    "dispatch_window_size": 2,
+    "main_entry_point": 0,
+    "max_rule_window_size": 15
+  },
+  "rule_infos": [
+    {
+      "default_literal_index": null,
+      "definitions": [
+        [
+          2
+        ]
+      ],
+      "destructuring_blocks": [
+        null
+      ],
+      "function_info": null,
+      "name": "data.example.has_telnet_server",
+      "num_registers": 6,
+      "result_reg": 0,
+      "rule_type": "Complete"
+    },
+    {
+      "default_literal_index": null,
+      "definitions": [
+        [
+          11
+        ]
+      ],
+      "destructuring_blocks": [
+        null
+      ],
+      "function_info": null,
+      "name": "data.example.telnet_servers",
+      "num_registers": 15,
+      "result_reg": 0,
+      "rule_type": "PartialSet"
+    }
+  ],
+  "rule_tree": {
+    "data": {
+      "example": {
+        "has_telnet_server": 0,
+        "telnet_servers": 1
+      }
+    }
+  },
+  "sources": [
+    {
+      "content": "package example\n\ndefault allow := false                              # unless otherwise defined, allow is false\n\nallow := {\n    \"allow\": count(violation) == 0,\n    \"violations\": violation\n}\n\nhas_telnet_server if {\n    count(telnet_servers) == 4\n}\n\ntelnet_servers[server.id] if {                              # a server is in the violation set if...\n    server := input.servers[_]                      # it exists in the input.servers collection and...\n    server.protocols[_] == \"telnet\"                 # it contains the \"telnet\" protocol.\n}\n\nviolation[server.id] if {                              # a server is in the violation set if...\n    some server\n    public_server[server]                           # it exists in the 'public_server' set and...\n    server.protocols[_] == \"http\"                   # it contains the insecure \"http\" protocol.\n}\n\nviolation[server.id] if {                              # a server is in the violation set if...\n    server := input.servers[_]                      # it exists in the input.servers collection and...\n    server.protocols[_] == \"telnet\"                 # it contains the \"telnet\" protocol.\n}\n\npublic_server[server]if  {                             # a server exists in the public_server set if...\n    some i, j\n    server := input.servers[_]                      # it exists in the input.servers collection and...\n    server.ports[_] == input.ports[i].id            # it references a port in the input.ports collection and...\n    input.ports[i].network == input.networks[j].id  # the port references a network in the input.networks collection and...\n    input.networks[j].public                        # the network is public.\n}",
+      "name": "tests/policies/allowed_server.rego"
+    }
+  ]
+}
